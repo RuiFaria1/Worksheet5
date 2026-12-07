@@ -58,11 +58,11 @@ int main() {
 
 	// Create output folders if it does not exist
 	if (_mkdir(outputFolder_train.c_str()) == 0) { cout << "Pasta criada com sucesso.\n"; }
-	else if (errno == EEXIST) { cout << "A pasta já existe.\n"; }
+	else if (errno == EEXIST) { cout << "A pasta ja existe.\n"; }
 	else { cerr << "Erro ao criar a pasta.\n";	}
 
 	if (_mkdir(outputFolder_test.c_str()) == 0) { cout << "Pasta criada com sucesso.\n"; }
-	else if (errno == EEXIST) { cout << "A pasta já existe.\n"; }
+	else if (errno == EEXIST) { cout << "A pasta ja existe.\n"; }
 	else { cerr << "Erro ao criar a pasta.\n"; }
 
 	// Iterate through all files in the input train folder
@@ -127,9 +127,9 @@ int main() {
 
 /* // SECTION FOR PREPROCESSING ANALYSIS
 
-// Nesta secção, para cada método de processamento aplicado, deverá ser apresentada uma breve descrição e análise, 
-// identificando os parâmetros e valores utilizados. 
-// Deverá ainda ser justificada a escolha de cada método, explicando a sua finalidade 
+// Nesta secï¿½ï¿½o, para cada mï¿½todo de processamento aplicado, deverï¿½ ser apresentada uma breve descriï¿½ï¿½o e anï¿½lise, 
+// identificando os parï¿½metros e valores utilizados. 
+// Deverï¿½ ainda ser justificada a escolha de cada mï¿½todo, explicando a sua finalidade 
 // e o contributo esperado para a melhoria da qualidade das imagens ou para as etapas seguintes do trabalho.
 
 */
