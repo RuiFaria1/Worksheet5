@@ -1,0 +1,14 @@
+{
+    "classes": [
+        {
+            "title": "blood_cell",
+            "shape": "bitmap",
+            "color": "#00FF15",
+            "geometry_config": {},
+            "id": 6462380,
+            "hotkey": ""
+        }
+    ],
+    "tags": [],
+    "projectType": "images"
+}
